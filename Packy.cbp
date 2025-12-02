@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Packy" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Option virtualFolders="LevelManager/;AbstractFactoryLevel/AbstractFactoryLevel2/;AbstractFactoryLevel/Interface/;EnemyAI/EnemyRedAI/;Game/;EnemyAI/EnemyBlueAI/;UI/MainMenuUI/;AbstractFactoryLevel/AbstractFactoryLevel3/;EnemyAI/IEnemyAI/;GameState/;Level/RectComponents/;EnemyAI/EnemyBrownAI/;MapGridEditor/;Assets/;Level/;AbstractFactoryLevel/AbstractFactoryLevel1/;UI/GameUI/;EnemyAI/EnemyPinkAI/;Player/;Collisions/;UI/GameUI/GameUIComponents/;Enemy/" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Packy" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="./" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Packy" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="./" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-std=gnu++14" />
+			<Add directory="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/include" />
+		</Compiler>
+		<Linker>
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libFLAC.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libfreetype.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libogg.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libopenal32.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-audio-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-graphics-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-main.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-main-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-network-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-system-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window-s.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libsfml-window-s-d.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libvorbis.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libvorbisenc.a" />
+			<Add library="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib/libvorbisfile.a" />
+			<Add directory="D:/GAME DEVELOPMENT/SFML/SFML-2.5.1/lib" />
+		</Linker>
+		<Unit filename="AbstractFactoryLevel1.cpp">
+			<Option virtualFolder="AbstractFactoryLevel/AbstractFactoryLevel1/" />
+		</Unit>
+		<Unit filename="AbstractFactoryLevel1.h">
+			<Option virtualFolder="AbstractFactoryLevel/AbstractFactoryLevel1/" />
+		</Unit>
+		<Unit filename="AbstractFactoryLevel2.cpp">
+			<Option virtualFolder="AbstractFactoryLevel/AbstractFactoryLevel2/" />
+		</Unit>
+		<Unit filename="AbstractFactoryLevel2.h">
+			<Option virtualFolder="AbstractFactoryLevel/AbstractFactoryLevel2/" />
+		</Unit>
+		<Unit filename="AbstractFactoryLevel3.cpp">
+			<Option virtualFolder="AbstractFactoryLevel/AbstractFactoryLevel3/" />
+		</Unit>
+		<Unit filename="AbstractFactoryLevel3.h">
+			<Option virtualFolder="AbstractFactoryLevel/AbstractFactoryLevel3/" />
+		</Unit>
+		<Unit filename="Assets.cpp">
+			<Option virtualFolder="Assets/" />
+		</Unit>
+		<Unit filename="Assets.h">
+			<Option virtualFolder="Assets/" />
+		</Unit>
+		<Unit filename="Collisions.cpp">
+			<Option virtualFolder="Collisions/" />
+		</Unit>
+		<Unit filename="Collisions.h">
+			<Option virtualFolder="Collisions/" />
+		</Unit>
+		<Unit filename="Enemy.cpp">
+			<Option virtualFolder="Enemy/" />
+		</Unit>
+		<Unit filename="Enemy.h">
+			<Option virtualFolder="Enemy/" />
+		</Unit>
+		<Unit filename="EnemyBlueAI.cpp">
+			<Option virtualFolder="EnemyAI/EnemyBlueAI/" />
+		</Unit>
+		<Unit filename="EnemyBlueAI.h">
+			<Option virtualFolder="EnemyAI/EnemyBlueAI/" />
+		</Unit>
+		<Unit filename="EnemyBrownAI.cpp">
+			<Option virtualFolder="EnemyAI/EnemyBrownAI/" />
+		</Unit>
+		<Unit filename="EnemyBrownAI.h">
+			<Option virtualFolder="EnemyAI/EnemyBrownAI/" />
+		</Unit>
+		<Unit filename="EnemyPinkAI.cpp">
+			<Option virtualFolder="EnemyAI/EnemyPinkAI/" />
+		</Unit>
+		<Unit filename="EnemyPinkAI.h">
+			<Option virtualFolder="EnemyAI/EnemyPinkAI/" />
+		</Unit>
+		<Unit filename="EnemyRedAI.cpp">
+			<Option virtualFolder="EnemyAI/EnemyRedAI/" />
+		</Unit>
+		<Unit filename="EnemyRedAI.h">
+			<Option virtualFolder="EnemyAI/EnemyRedAI/" />
+		</Unit>
+		<Unit filename="Game.cpp">
+			<Option virtualFolder="Game/" />
+		</Unit>
+		<Unit filename="Game.h">
+			<Option virtualFolder="Game/" />
+		</Unit>
+		<Unit filename="GameState.cpp">
+			<Option virtualFolder="GameState/" />
+		</Unit>
+		<Unit filename="GameState.h">
+			<Option virtualFolder="GameState/" />
+		</Unit>
+		<Unit filename="GameUI.cpp">
+			<Option virtualFolder="UI/GameUI/" />
+		</Unit>
+		<Unit filename="GameUI.h">
+			<Option virtualFolder="UI/GameUI/" />
+		</Unit>
+		<Unit filename="GameUIComponents.cpp">
+			<Option virtualFolder="UI/GameUI/GameUIComponents/" />
+		</Unit>
+		<Unit filename="GameUIComponents.h">
+			<Option virtualFolder="UI/GameUI/GameUIComponents/" />
+		</Unit>
+		<Unit filename="IAbstractFactoryLevel.cpp">
+			<Option virtualFolder="AbstractFactoryLevel/Interface/" />
+		</Unit>
+		<Unit filename="IAbstractFactoryLevel.h">
+			<Option virtualFolder="AbstractFactoryLevel/Interface/" />
+		</Unit>
+		<Unit filename="IEnemyAI.cpp">
+			<Option virtualFolder="EnemyAI/IEnemyAI/" />
+		</Unit>
+		<Unit filename="IEnemyAI.h">
+			<Option virtualFolder="EnemyAI/IEnemyAI/" />
+		</Unit>
+		<Unit filename="Level.cpp">
+			<Option virtualFolder="Level/" />
+		</Unit>
+		<Unit filename="Level.h">
+			<Option virtualFolder="Level/" />
+		</Unit>
+		<Unit filename="LevelManager.cpp">
+			<Option virtualFolder="LevelManager/" />
+		</Unit>
+		<Unit filename="LevelManager.h">
+			<Option virtualFolder="LevelManager/" />
+		</Unit>
+		<Unit filename="MainMenuUI.cpp">
+			<Option virtualFolder="UI/MainMenuUI/" />
+		</Unit>
+		<Unit filename="MainMenuUI.h">
+			<Option virtualFolder="UI/MainMenuUI/" />
+		</Unit>
+		<Unit filename="MapGridEditor.cpp">
+			<Option virtualFolder="MapGridEditor/" />
+		</Unit>
+		<Unit filename="MapGridEditor.h">
+			<Option virtualFolder="MapGridEditor/" />
+		</Unit>
+		<Unit filename="Packy.cpp" />
+		<Unit filename="Player.cpp">
+			<Option virtualFolder="Player/" />
+		</Unit>
+		<Unit filename="Player.h">
+			<Option virtualFolder="Player/" />
+		</Unit>
+		<Unit filename="RectComponents.cpp">
+			<Option virtualFolder="Level/RectComponents/" />
+		</Unit>
+		<Unit filename="RectComponents.h">
+			<Option virtualFolder="Level/RectComponents/" />
+		</Unit>
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
